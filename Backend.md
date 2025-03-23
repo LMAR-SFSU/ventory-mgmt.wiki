@@ -89,3 +89,13 @@ urlpatterns = [
 python manage.py runserver
 ```
 17. From the previous step, we go to `http://127.0.0.1:8000/` in a browser, and we should see a formatted HTTP response in the browser.
+
+# Initial setup videos
+
+## Test endpoint implementation
+- Video link: https://youtu.be/cJveiktaOSQ?si=plwiwVcgmc1YAckm
+- From minute 1:20 to 4:00, we got the implementation for the initial test endpoint.
+
+## Initial Django project structure
+- Video link: https://youtu.be/NoLF7Dlu5mc?si=ND0b181zPTxwkuEe
+- From minute 0:00 to 5:20, we got the initial idea for the Django app structure
