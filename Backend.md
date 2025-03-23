@@ -5,7 +5,7 @@ We'll share items like:
 - Most useful videos/links/articles/etc used to develop the REST API
 - Troubleshooting scenarios
 
-# Initial setup
+# Initial setup steps
 
 For the initial setup of the Django project, we only considered the `Django` and `Django REST framework` dependencies to start with. As we continue with the development of the app, we'll add more dependencies to handle database interactions, encryption, environment variables, etc.
 
